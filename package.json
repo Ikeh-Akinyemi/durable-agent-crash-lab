@@ -1,0 +1,32 @@
+{
+  "name": "durable-agent-crash-lab",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "refund-api": "node refund-api/server.mjs",
+    "lab": "node lab/run.mjs"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "4.0.127",
+    "@ai-sdk/workflow": "2.0.139",
+    "@workflow/world-postgres": "5.9.0",
+    "ai": "7.1.17",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "workflow": "5.13.2",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "typescript": "7.1.2"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

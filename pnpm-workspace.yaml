@@ -1,0 +1,7 @@
+packages:
+  - '.'
+# The app builds without these packages' install scripts, so pnpm skips them.
+allowBuilds:
+  '@swc/core': false
+  cbor-extract: false
+  esbuild: false
